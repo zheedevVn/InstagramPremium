@@ -1,0 +1,10 @@
+Package: com.zheedevvn.instagrampremium
+Name: InstagramPremium
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Tweak Instagram toàn diện cho iOS — phát triển bởi Zhee Dev (zheedevVn)
+Homepage: https://mmovn.space
+Maintainer: Zhee Dev
+Author: Zhee Dev
+Section: Tweaks
+Depends: mobilesubstrate
