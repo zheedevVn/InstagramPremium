@@ -71,7 +71,7 @@ static char rowStaticRef[] = "row";
     
     if (![[[NSUserDefaults standardUserDefaults] objectForKey:@"InstagramPremiumFirstRun"] isEqualToString:SCIVersionString]) {
         UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"Thông tin cài đặt InstagramPremium"
-                                                                       message:@"Trong tương lai: Nhấn giữ (1–2 giây) vào biểu tượng ba gạch (☰) ở góc trên bên phải trang hồ sơ hoặc nhấn giữ tab Trang chủ để mở lại cài đặt InstagramPremium."
+                                                                       message:@"Trong tương lai: Nhấn giữ nút ba gạch (☰) ở trang hồ sơ, nhấn giữ tab Trang chủ (Home), hoặc chạm giữ 3 ngón tay vào màn hình để mở lại cài đặt InstagramPremium."
                                                                 preferredStyle:UIAlertControllerStyleAlert];
         
         [alert addAction:[UIAlertAction actionWithTitle:@"Tôi hiểu rồi!"

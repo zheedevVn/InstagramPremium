@@ -90,11 +90,21 @@
     [topMostController() presentViewController:acVC animated:true completion:nil];
 }
 + (void)showSettingsVC:(UIWindow *)window {
-    UIViewController *rootController = [window rootViewController];
+    UIViewController *presenter = topMostController();
+    if (!presenter && window) {
+        presenter = [window rootViewController];
+    }
+    if (!presenter) return;
+
+    if ([presenter isKindOfClass:[UINavigationController class]]) {
+        UINavigationController *nav = (UINavigationController *)presenter;
+        if ([[nav topViewController] isKindOfClass:[SCISettingsViewController class]]) return;
+    }
+
     SCISettingsViewController *settingsViewController = [SCISettingsViewController new];
     UINavigationController *navigationController = [[UINavigationController alloc] initWithRootViewController:settingsViewController];
     
-    [rootController presentViewController:navigationController animated:YES completion:nil];
+    [presenter presentViewController:navigationController animated:YES completion:nil];
 }
 
 // Colours
