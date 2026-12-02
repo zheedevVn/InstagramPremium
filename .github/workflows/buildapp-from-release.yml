@@ -165,6 +165,15 @@ jobs:
                 rm -rf packages/RyukGram.bundle
                 cp -R "$BUNDLE_SRC" packages/RyukGram.bundle
 
+                # Override bundle localizations with the repo's updated InstagramPremium strings
+                for lproj in src/Localization/Resources/*.lproj; do
+                  lang="$(basename "$lproj")"
+                  if [ -f "$lproj/Localizable.strings" ]; then
+                    mkdir -p "packages/RyukGram.bundle/$lang"
+                    cp "$lproj/Localizable.strings" "packages/RyukGram.bundle/$lang/Localizable.strings"
+                  fi
+                done
+
                 if [ "${{ inputs.build_sideload }}" = "true" ]; then
                   # Match the @rpath LC that ipapatch writes into target binaries.
                   cp "$ZX_DYLIB" packages/zxPluginsInject.dylib
