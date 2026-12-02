@@ -1,0 +1,38 @@
+name: ✨ Feature Request
+description: Have an idea for a new feature/enhancement? Let us know!
+title: 'feat: '
+labels:
+  - enhancement
+assignees:
+  - zheedevVn
+body:
+  - type: checkboxes
+    id: before-start
+    attributes:
+      label: Trước khi đề xuất tính năng (Before creating a feature request)...
+      description: 'Vui lòng đảm bảo bạn đã thực hiện các bước sau:'
+      options:
+        - label: >-
+            Tôi đã đọc kỹ hướng dẫn trong [README](https://github.com/zheedevVn/InstagramPremium#readme)
+          required: true
+        - label: Tôi đã kiểm tra và chắc chắn tính năng này chưa được đề xuất trước đó
+          required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả (Description)
+      description: Mô tả rõ ràng vấn đề hoặc tính năng bạn mong muốn
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Giải pháp đề xuất (Describe the solution you'd like)
+      description: Nếu bạn có ý tưởng cách hoạt động, hãy mô tả chi tiết
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Giải pháp thay thế (Describe alternatives you've considered)
+      description: Bạn đã cân nhắc giải pháp thay thế nào khác chưa?

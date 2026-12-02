@@ -1,0 +1,89 @@
+name: 🐛 Bug Report
+description: "Notice something isn't working quite right? Help improve the tweak by reporting issues that you experience."
+title: 'bug: '
+labels:
+  - bug
+assignees:
+  - zheedevVn
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <br>
+        
+        >[!TIP]
+        > Nếu bạn cần hỗ trợ nhanh, hãy truy cập [trang Discussions của InstagramPremium](https://github.com/zheedevVn/InstagramPremium/discussions) hoặc liên hệ Telegram [@zheevipv1](https://t.me/zheevipv1).
+  - type: checkboxes
+    id: before-start
+    attributes:
+      label: Trước khi tạo báo lỗi (Before creating a bug report)...
+      description: 'Vui lòng đảm bảo bạn đã thực hiện các bước sau:'
+      options:
+        - label: >-
+            Tôi đã đọc kỹ hướng dẫn trong [README](https://github.com/zheedevVn/InstagramPremium#readme)
+          required: true
+        - label: Tôi đã kiểm tra và chắc chắn lỗi này chưa được báo cáo trước đó
+          required: true
+        - label: >-
+            Tôi chắc chắn lỗi này xuất hiện trên phiên bản mới nhất của InstagramPremium
+          required: true
+        - label: >-
+            Tôi chắc chắn đây là lỗi phát sinh từ tweak chứ không phải do tài khoản/mạng
+          required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi (Description)
+      description: Mô tả ngắn gọn và rõ ràng vấn đề bạn gặp phải
+      placeholder: >-
+        Cung cấp càng nhiều thông tin chi tiết càng tốt!
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Các bước tái hiện lỗi (Minimal Reproduction)
+      description: Các bước cụ thể để tái hiện lại lỗi
+      placeholder: >-
+        Ảnh chụp màn hình hoặc video sẽ giúp việc sửa lỗi nhanh hơn rất nhiều
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: '---'
+  - type: input
+    id: info-instagrampremium-version
+    attributes:
+      label: Phiên bản InstagramPremium
+      description: Xem ở phần cuối trong trang cài đặt tweak
+      placeholder: e.g. v1.6.0
+    validations:
+      required: true
+  - type: input
+    id: info-instagram-version
+    attributes:
+      label: Phiên bản Instagram
+      description: Xem ở phần cuối trong trang cài đặt tweak
+      placeholder: e.g. 457.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: info-install-type
+    attributes:
+      label: Phương thức cài đặt (Install Type)
+      description: Cách bạn đã cài đặt InstagramPremium
+      options:
+        - Sideloaded
+        - TrollStore
+        - Jailbroken (Rootless)
+        - Jailbroken (Rootful)
+    validations:
+      required: true
+  - type: textarea
+    id: info-device-info
+    attributes:
+      label: Thông tin thiết bị (Device Info)
+      description: Chi tiết thiết bị iOS đang chạy tweak
+      value: |-
+        Model: [VD: iPhone 15 Pro]
+        iOS Version: [VD: 18.4]
